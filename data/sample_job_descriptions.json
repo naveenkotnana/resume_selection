@@ -1,0 +1,50 @@
+{
+    "Data Scientist - NLP & Machine Learning": {
+        "title": "Data Scientist - NLP & Machine Learning",
+        "category": "Data Science",
+        "description": "We are looking for a Data Scientist with expertise in Python, Machine Learning, Scikit-Learn, Pandas, NumPy, NLP, TF-IDF, Naive Bayes, SQL, and Streamlit. The candidate will build predictive models, automate resume screening pipelines, evaluate ML classifiers, and deploy production-ready solutions. Experience with PyTorch or TensorFlow, Docker, and AWS is a strong plus.",
+        "required_skills": [
+            "Python",
+            "Machine Learning",
+            "NLP",
+            "TF-IDF",
+            "Naive Bayes",
+            "Scikit-Learn",
+            "Pandas",
+            "SQL",
+            "Streamlit"
+        ]
+    },
+    "Full Stack Web Developer (React + Node)": {
+        "title": "Full Stack Web Developer (React + Node)",
+        "category": "Web Development",
+        "description": "Seeking a Full Stack Developer experienced in React, Node.js, Express, TypeScript, JavaScript, MongoDB, PostgreSQL, REST APIs, HTML5, CSS3, Tailwind CSS, Redux Toolkit, and Docker. Must be capable of building responsive SPAs and scalable backend microservices.",
+        "required_skills": [
+            "React",
+            "Node.js",
+            "TypeScript",
+            "JavaScript",
+            "Express",
+            "PostgreSQL",
+            "MongoDB",
+            "REST APIs",
+            "Docker"
+        ]
+    },
+    "Cloud & DevOps Engineer": {
+        "title": "Cloud & DevOps Engineer",
+        "category": "DevOps & Cloud",
+        "description": "Hiring a DevOps Engineer to design CI/CD pipelines and manage cloud infrastructure. Must be proficient in AWS, Docker, Kubernetes, Terraform, Linux, Bash, Jenkins, Prometheus, Grafana, and GitOps.",
+        "required_skills": [
+            "AWS",
+            "Docker",
+            "Kubernetes",
+            "Terraform",
+            "CI/CD",
+            "Linux",
+            "Bash",
+            "Jenkins",
+            "Prometheus"
+        ]
+    }
+}

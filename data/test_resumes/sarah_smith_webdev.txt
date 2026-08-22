@@ -1,0 +1,19 @@
+Sarah Smith
+Email: sarah.smith@example.com | GitHub: github.com/sarahsmith | Portfolio: sarahsmith.dev
+
+SUMMARY
+Frontend & Full Stack Web Developer with 4 years of experience building modern web applications using React, Next.js, TypeScript, and Node.js.
+
+TECHNICAL SKILLS
+Frontend: React, TypeScript, JavaScript (ES6+), Next.js, Redux Toolkit, Tailwind CSS, HTML5, CSS3
+Backend: Node.js, Express, PostgreSQL, MongoDB, RESTful APIs, GraphQL
+DevOps & Tools: Docker, Git, Webpack, Jest, Vercel, AWS S3
+
+EXPERIENCE
+Full Stack Developer | PixelCraft Solutions (2022 - Present)
+- Developed responsive Single Page Applications (SPA) serving 50k+ daily active users.
+- Built scalable REST APIs using Express and Node.js with PostgreSQL backend.
+- Optimized frontend bundle size by 35% using code splitting and lazy loading.
+
+EDUCATION
+B.Tech in Information Technology | Tech Institute (2018 - 2022)

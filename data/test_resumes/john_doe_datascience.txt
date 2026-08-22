@@ -1,0 +1,20 @@
+John Doe
+Email: john.doe@example.com | Phone: +1-555-0192 | LinkedIn: linkedin.com/in/johndoe
+
+SUMMARY
+Data Scientist with 3+ years of experience designing and implementing machine learning solutions, NLP pipelines, and automated text classification systems.
+
+TECHNICAL SKILLS
+Languages: Python, SQL, R
+Machine Learning & NLP: Scikit-Learn, TF-IDF, Naive Bayes, Pandas, NumPy, NLP, Transformers, NLTK, spaCy
+Frameworks & Tools: Streamlit, FastAPI, Docker, Git, Tableau, AWS (EC2, S3)
+
+EXPERIENCE
+Machine Learning Engineer | Apex Analytics (2023 - Present)
+- Designed an automated resume screening system using TF-IDF feature extraction and Multinomial Naive Bayes classification with 94% accuracy.
+- Automated candidate shortlisting workflows, reducing HR review time by 65%.
+- Built interactive Streamlit dashboard for recruiter evaluation and batch resume ranking.
+- Implemented cosine similarity algorithms to match candidates against job descriptions.
+
+EDUCATION
+B.S. in Computer Science | State University (2019 - 2023)

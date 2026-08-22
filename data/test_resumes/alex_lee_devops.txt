@@ -1,0 +1,20 @@
+Alex Lee
+Email: alex.lee@cloudops.io | Phone: +1-555-0143
+
+SUMMARY
+DevOps & Cloud Engineer with 5 years experience in AWS infrastructure, Kubernetes cluster management, Terraform IaC, and automated CI/CD pipelines.
+
+TECHNICAL SKILLS
+Cloud & Infrastructure: AWS (EC2, EKS, S3, RDS, IAM, CloudWatch), Terraform, Ansible
+Containers & Orchestration: Docker, Kubernetes, Helm, ArgoCD
+CI/CD & Scripting: Jenkins, GitLab CI, GitHub Actions, Linux (Ubuntu, RHEL), Bash, Python
+Monitoring: Prometheus, Grafana, ELK Stack
+
+EXPERIENCE
+Senior DevOps Engineer | CloudScale Inc. (2021 - Present)
+- Architected Kubernetes microservices infrastructure on AWS EKS using Terraform.
+- Built end-to-end CI/CD deployment pipelines reducing release cycles from days to minutes.
+- Maintained 99.99% system uptime through automated monitoring and alerting with Prometheus & Grafana.
+
+EDUCATION
+B.S. in Computer Engineering | National University (2017 - 2021)
